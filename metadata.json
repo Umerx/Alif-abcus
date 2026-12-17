@@ -1,0 +1,8 @@
+{
+  "name": "Remix Alif \u0026 Abacus themed and simplified",
+  "description": "Offline-first bilingual English (LTR) and Urdu (RTL) Montessori learning studio for ages 3–6 with guided multi-stroke tracing, counting, and an Admin Trace Path Recorder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

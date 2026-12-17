@@ -1,0 +1,293 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="montessori-wood"] {
+  color-scheme: light;
+  --background: #F7F4EE;
+  --surface-paper: #FBF9F5;
+  --surface-wood: #EFE9DC;
+  --surface-tray: #E6DEC8;
+  --surface-input: #FFFFFF;
+  --surface-overlay: rgba(251, 249, 245, 0.95);
+  --surface-scrim: rgba(43, 36, 29, 0.45);
+  --border-subtle: #DDD4C1;
+  --border-strong: #C9BDAA;
+  --shadow-wood: #D8CEBA;
+  --text-primary: #2B241D;
+  --text-secondary: #6E6256;
+  --accent-primary: #C86D3B;
+  --accent-primary-hover: #B25C2E;
+  --accent-primary-btn: #C86D3B;
+  --accent-primary-btn-hover: #B25C2E;
+  --accent-primary-border: #A65429;
+  --accent-primary-shadow: #8F4722;
+  --accent-success: #3E7B5E;
+  --accent-success-btn: #3E7B5E;
+  --accent-success-border: #2E624A;
+  --accent-success-shadow: #244F3B;
+  --accent-guide: #2F5D8C;
+  --accent-guide-btn: #2F5D8C;
+  --accent-guide-border: #214468;
+  --accent-guide-shadow: #1A3653;
+  --paper-dot: rgba(110, 98, 86, 0.06);
+
+  /* Canvas Palette Tokens */
+  --canvas-paper: #FDF8EE;
+  --canvas-grid: rgba(138, 109, 76, 0.16);
+  --guide-stroke: #3F6C99;
+  --guide-text: rgba(44, 33, 24, 0.24);
+  --guide-text-rgb: 43, 36, 29;
+  --ink-active: #1F4E78;
+  --ink-completed: #2E6F40;
+  --trace-start: #C86D3B;
+  --trace-end: #2E6F40;
+  --nuqta-accent: #B83B2A;
+}
+
+[data-theme="low-glare-night"] {
+  color-scheme: dark;
+  --background: #16191D;
+  --surface-paper: #1F242B;
+  --surface-wood: #282F38;
+  --surface-tray: #313944;
+  --surface-input: #252B33;
+  --surface-overlay: rgba(31, 36, 43, 0.96);
+  --surface-scrim: rgba(10, 12, 16, 0.72);
+  --border-subtle: #38414D;
+  --border-strong: #4D5868;
+  --shadow-wood: #101317;
+  --text-primary: #F0ECE3;
+  --text-secondary: #B7B0A4;
+  --accent-primary: #D98A5C;
+  --accent-primary-hover: #C87849;
+  --accent-primary-btn: #B85F2D;
+  --accent-primary-btn-hover: #A45224;
+  --accent-primary-border: #96491F;
+  --accent-primary-shadow: #6D3416;
+  --accent-success: #5FB689;
+  --accent-success-btn: #2E6D4E;
+  --accent-success-border: #23553C;
+  --accent-success-shadow: #183E2B;
+  --accent-guide: #7BB4EC;
+  --accent-guide-btn: #2C5E8F;
+  --accent-guide-border: #214970;
+  --accent-guide-shadow: #173553;
+  --paper-dot: rgba(240, 236, 227, 0.05);
+
+  /* Canvas Palette Tokens */
+  --canvas-paper: #1C2128;
+  --canvas-grid: rgba(240, 236, 227, 0.14);
+  --guide-stroke: #7FAAD4;
+  --guide-text: rgba(240, 236, 227, 0.22);
+  --guide-text-rgb: 240, 236, 227;
+  --ink-active: #7BB4EC;
+  --ink-completed: #69C190;
+  --trace-start: #E69564;
+  --trace-end: #69C190;
+  --nuqta-accent: #E07B67;
+}
+
+[data-theme="meadow-sky"] {
+  color-scheme: light;
+  --background: #EEF5F8;
+  --surface-paper: #F9FCFE;
+  --surface-wood: #E2EEF2;
+  --surface-tray: #D3E4EB;
+  --surface-input: #FFFFFF;
+  --surface-overlay: rgba(249, 252, 254, 0.96);
+  --surface-scrim: rgba(25, 43, 52, 0.45);
+  --border-subtle: #C6DCE5;
+  --border-strong: #A8C6D3;
+  --shadow-wood: #BDD3DC;
+  --text-primary: #182C35;
+  --text-secondary: #4D6A77;
+  --accent-primary: #2D805B;
+  --accent-primary-hover: #24694A;
+  --accent-primary-btn: #2D805B;
+  --accent-primary-btn-hover: #24694A;
+  --accent-primary-border: #1D583D;
+  --accent-primary-shadow: #15442F;
+  --accent-success: #257A67;
+  --accent-success-btn: #257A67;
+  --accent-success-border: #1C6051;
+  --accent-success-shadow: #13473C;
+  --accent-guide: #266494;
+  --accent-guide-btn: #266494;
+  --accent-guide-border: #1C4C72;
+  --accent-guide-shadow: #143A57;
+  --paper-dot: rgba(38, 100, 148, 0.06);
+
+  /* Canvas Palette Tokens */
+  --canvas-paper: #F6FBFD;
+  --canvas-grid: rgba(38, 100, 148, 0.14);
+  --guide-stroke: #3476A8;
+  --guide-text: rgba(24, 44, 53, 0.22);
+  --guide-text-rgb: 24, 44, 53;
+  --ink-active: #1E5F8F;
+  --ink-completed: #267855;
+  --trace-start: #2D805B;
+  --trace-end: #C95B3C;
+  --nuqta-accent: #C95B3C;
+}
+
+[data-theme="high-contrast"] {
+  color-scheme: light;
+  --background: #FFFFFF;
+  --surface-paper: #FFFFFF;
+  --surface-wood: #F2F4F7;
+  --surface-tray: #E4E7EC;
+  --surface-input: #FFFFFF;
+  --surface-overlay: rgba(255, 255, 255, 0.98);
+  --surface-scrim: rgba(0, 0, 0, 0.65);
+  --border-subtle: #4B5563;
+  --border-strong: #111827;
+  --shadow-wood: #1F2937;
+  --text-primary: #000000;
+  --text-secondary: #1F2937;
+  --accent-primary: #0044CC;
+  --accent-primary-hover: #003399;
+  --accent-primary-btn: #0044CC;
+  --accent-primary-btn-hover: #003399;
+  --accent-primary-border: #00287A;
+  --accent-primary-shadow: #001A52;
+  --accent-success: #006B3C;
+  --accent-success-btn: #006B3C;
+  --accent-success-border: #004D2B;
+  --accent-success-shadow: #00331D;
+  --accent-guide: #0044CC;
+  --accent-guide-btn: #0044CC;
+  --accent-guide-border: #00287A;
+  --accent-guide-shadow: #001A52;
+  --paper-dot: rgba(0, 0, 0, 0.08);
+
+  /* Canvas Palette Tokens */
+  --canvas-paper: #FFFFFF;
+  --canvas-grid: rgba(0, 0, 0, 0.22);
+  --guide-stroke: #0044CC;
+  --guide-text: rgba(0, 0, 0, 0.28);
+  --guide-text-rgb: 0, 0, 0;
+  --ink-active: #003BB3;
+  --ink-completed: #006B3C;
+  --trace-start: #CC2900;
+  --trace-end: #006B3C;
+  --nuqta-accent: #CC2900;
+}
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    background-color: var(--background);
+    color: var(--text-primary);
+    transition: background-color 180ms ease, color 180ms ease;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+
+  code, pre, .font-mono {
+    font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.font-display {
+  font-family: "Outfit", "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+.font-urdu {
+  font-family: "Jameel Noori Nastaliq", "Noto Nastaliq Urdu", serif;
+  line-height: 2.25;
+}
+
+.font-urdu-tight {
+  font-family: "Jameel Noori Nastaliq", "Noto Nastaliq Urdu", serif;
+  line-height: 1.85;
+}
+
+@layer components {
+  .wood-block {
+    background-color: var(--surface-paper);
+    border: 1px solid var(--border-subtle);
+    box-shadow: 0 3px 0 var(--shadow-wood);
+    transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 150ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 150ms ease,
+      background-color 150ms ease;
+  }
+
+  .wood-block:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--shadow-wood);
+  }
+
+  .wood-block-primary {
+    background-color: var(--accent-primary-btn);
+    border-color: var(--accent-primary-border);
+    box-shadow: 0 3px 0 var(--accent-primary-shadow);
+  }
+
+  .wood-block-primary:hover:not(:disabled) {
+    background-color: var(--accent-primary-btn-hover);
+  }
+
+  .wood-block-primary:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--accent-primary-shadow);
+  }
+
+  .wood-block-success {
+    background-color: var(--accent-success-btn);
+    border-color: var(--accent-success-border);
+    box-shadow: 0 3px 0 var(--accent-success-shadow);
+  }
+
+  .wood-block-success:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--accent-success-shadow);
+  }
+
+  .wood-block-guide {
+    background-color: var(--accent-guide-btn);
+    border-color: var(--accent-guide-border);
+    box-shadow: 0 3px 0 var(--accent-guide-shadow);
+  }
+
+  .wood-block-guide:active:not(:disabled) {
+    transform: translateY(2px);
+    box-shadow: 0 1px 0 var(--accent-guide-shadow);
+  }
+
+  .wood-tray {
+    background-color: var(--surface-wood);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .paper-sheet {
+    background-color: var(--surface-paper);
+    border: 1px solid var(--border-subtle);
+    background-image: radial-gradient(var(--paper-dot) 1px, transparent 0);
+    background-size: 20px 20px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
